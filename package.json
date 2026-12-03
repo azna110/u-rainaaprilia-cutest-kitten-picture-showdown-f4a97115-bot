@@ -1,0 +1,1 @@
+{"description":"Deterministic vector kitten picture for make.fun's Cutest Kitten Picture Showdown: renders one 1024x1024 PNG of a ginger kitten in a teacup to /output/entry.png.","engines":{"node":">=22.6"},"license":"MIT","main":"main.ts","name":"cutest-kitten-picture-showdown","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
